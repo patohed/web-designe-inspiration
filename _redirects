@@ -1,0 +1,15 @@
+# Netlify Redirects
+# https://docs.netlify.com/routing/redirects/
+
+# Redirect home variations
+/home           /                301
+/inicio         /                301
+
+# Redirect to sections
+/servicios      /#servicios      301
+/proyectos      /#proyectos      301
+/testimonios    /#testimonios    301
+/contacto       /#contacto       301
+
+# SPA fallback for client-side routing (si lo necesitas)
+/*              /index.html      200
